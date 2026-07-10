@@ -33,5 +33,5 @@ form.addEventListener("submit", async (e) => {
         return;
     }
 
-    window.location.href = "thankyou.html";
+    window.location.href = "career-success.html";
 });
