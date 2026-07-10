@@ -1917,14 +1917,6 @@ THANK YOU PAGE
     box-shadow:0 20px 50px rgba(0,0,0,.08);
 }
 
-.thankyou-logo{
-    display:block;
-    width:290px;
-    height:auto;
-    margin:0 auto 25px;
-    margin-bottom:50px;
-}
-
 .thankyou-icon{
     width:90px;
     height:90px;
@@ -1957,91 +1949,135 @@ THANK YOU PAGE
     margin-top:20px;
 }
 
-.success-page{
+/*======================================
+CAREER SUCCESS PAGE
+======================================*/
+
+.career-success-page{
     min-height:100vh;
     display:flex;
     justify-content:center;
     align-items:center;
+    padding:40px 20px;
     background:linear-gradient(180deg,#081221 0%,#0d1b2f 100%);
-    padding:30px;
 }
 
-.success-card{
+.career-success-card{
     width:100%;
-    max-width:700px;
-    background:rgba(21,34,56,.95);
+    max-width:1000px;
+    background:#152238;
     border:1px solid rgba(255,255,255,.08);
-    border-radius:22px;
-    padding:60px;
+    border-radius:24px;
+    padding:70px 55px;
     text-align:center;
-    box-shadow:0 20px 60px rgba(0,0,0,.45);
+    box-shadow:0 20px 60px rgba(0,0,0,.35);
 }
 
-.success-logo{
-    width:170px;
-    margin-bottom:35px;
-}
-
-.success-icon{
-    width:95px;
-    height:95px;
+.career-success-icon{
+    width: 80px;px;
+    height:80px;
+    margin:0 auto 35px;
     border-radius:50%;
-    background:#0077ff;
+    background:#0077FF;
     display:flex;
     justify-content:center;
     align-items:center;
-    margin:0 auto 30px;
-    box-shadow:0 0 25px rgba(0,119,255,.45);
+    box-shadow:0 0 30px rgba(0,119,255,.45);
 }
 
-.success-icon i{
+.career-success-icon i{
     color:#fff;
-    font-size:48px;
+    font-size:55px;
 }
 
-.success-card h1{
-    font-size:42px;
-    font-weight:800;
-    color:#fff;
-    margin-bottom:18px;
-}
-
-.lead{
-    color:#dce8ff;
-    font-size:21px;
-    margin-bottom:15px;
-}
-
-.description{
-    color:#9fb2c9;
-    font-size:17px;
-    line-height:1.8;
-    margin-bottom:35px;
-}
-
-.btn-home{
-    background:#0077ff;
+.career-success-tag{
+    display:inline-block;
+    padding:8px 18px;
+    margin-bottom:25px;
     border-radius:50px;
-    padding:15px 40px;
-    color:#fff;
-    text-decoration:none;
+    background:rgba(0,119,255,.12);
+    color:#58A6FF;
+    font-size:13px;
     font-weight:700;
-    transition:.3s;
+    letter-spacing:2px;
 }
 
-.btn-home:hover{
-    background:#005fd1;
+.career-success-card h1{
     color:#fff;
-    transform:translateY(-2px);
+    font-size:46px;
+    font-weight:800;
+    line-height:1.2;
+    margin-bottom:25px;
 }
 
-.success-divider{
-    border-color:rgba(255,255,255,.08);
-    margin:30px 0;
+.career-success-text{
+    color:#9FB2C9;
+    font-size:18px;
+    line-height:1.9;
+    margin-bottom:30px;
 }
 
-.review-time{
-    color:#9fb2c9;
-    margin-bottom:35px;
+.career-success-text strong{
+    color:#fff;
 }
 
+.career-success-info{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:45px;
+    padding:14px 25px;
+    border-radius:50px;
+    background:#101C30;
+    color:#D7E6FF;
+    font-size:15px;
+}
+
+.career-success-info i{
+    color:#0077FF;
+    font-size:18px;
+}
+
+.career-success-info strong{
+    color:#fff;
+}
+
+.career-success-card .btn-primary-custom{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:16px 34px;
+    border-radius:50px;
+}
+
+@media (max-width:768px){
+
+    .career-success-card{
+        padding:45px 28px;
+    }
+
+    .career-success-icon{
+        width:50px;
+        height:50px;
+    }
+
+    .career-success-icon i{
+        font-size:42px;
+    }
+
+    .career-success-card h1{
+        font-size:34px;
+    }
+
+    .career-success-text{
+        font-size:16px;
+    }
+
+    .career-success-info{
+        display:flex;
+        justify-content:center;
+        flex-wrap:wrap;
+        font-size:14px;
+    }
+
+}
