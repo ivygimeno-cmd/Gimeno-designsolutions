@@ -1909,7 +1909,7 @@ THANK YOU PAGE
 
 .thankyou-card{
     background:#16263d;
-    max-width:750px;
+    max-width:1000px;
     width:100%;
     text-align:center;
     padding:60px 40px;
@@ -1939,7 +1939,7 @@ THANK YOU PAGE
 
 .thankyou-card p{
     color:#6c757d;
-    font-size:18px;
+    font-size:20px;
     line-height:1.8;
     margin-bottom:30px;
     text-align:center;
