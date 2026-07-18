@@ -67,9 +67,6 @@ if (contactForm) {
 }
 
 
-/*==============================
-LANGUAGE DROPDOWN
-==============================*/
 
 const langToggle = document.getElementById("langToggle");
 const langMenu = document.getElementById("langMenu");
@@ -92,9 +89,6 @@ if (langToggle && langMenu) {
 
 }
 
-/*==============================
-LANGUAGE TRANSLATION
-==============================*/
 
 const langOptions = document.querySelectorAll(".lang-option");
 const currentFlag = document.getElementById("currentFlag");

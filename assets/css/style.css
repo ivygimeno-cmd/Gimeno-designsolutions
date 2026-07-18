@@ -1,6 +1,3 @@
-/*==============================
-Google Font
-===============================*/
 
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap');
 *{
@@ -54,31 +51,28 @@ padding:100px 0;
 
 }
 
-/*==============================
-ROOT COLORS
-===============================*/
 
 :root{
 
-    /* Brand Colors */
+    
 
     --primary:#0077FF;
     --primary-light:#3A9DFF;
     --primary-dark:#0057CC;
 
-    /* Background */
+    
 
     --bg:#081221;
     --bg-secondary:#101C30;
     --bg-card:#152238;
 
-    /* Text */
+    
 
     --white:#FFFFFF;
     --text:#EAF2FF;
     --gray:#9FB2C9;
 
-    /* Effects */
+    
 
     --glass:rgba(255,255,255,.06);
     --glass-hover:rgba(255,255,255,.09);
@@ -90,9 +84,6 @@ ROOT COLORS
 
 }
 
-/*==============================
-Scrollbar
-===============================*/
 
 ::-webkit-scrollbar{
 
@@ -120,9 +111,6 @@ background:#3B82F6;
 
 }
 
-/*=================================
-NAVBAR
-=================================*/
 
 .custom-navbar{
 
@@ -208,9 +196,6 @@ NAVBAR
 
 
 
-/*==============================
-LANGUAGE SWITCHER
-==============================*/
 
 .language-switcher{
     position:relative;
@@ -280,7 +265,7 @@ LANGUAGE SWITCHER
 }
 
 
-/* Active Navigation */
+
 
 .navbar .nav-link.active{
 
@@ -304,9 +289,6 @@ LANGUAGE SWITCHER
 
 
 
-/*=================================
-HERO
-=================================*/
 
 .hero{
 
@@ -537,9 +519,6 @@ HERO
     }
 
 }
-/*=========================
-Hero Logo
-=========================*/
 
 .hero-logo{
 
@@ -599,9 +578,6 @@ Hero Logo
 
 }
 
-/*==============================
-SERVICES
-===============================*/
 
 .services{
 
@@ -691,9 +667,6 @@ SERVICES
 
 }
 
-/*=================================
-PROJECTS
-=================================*/
 
 .projects{
     background:#0B1628;
@@ -864,9 +837,6 @@ PROJECTS
     transform:scale(1.05);
 }
 
-/*=================================
-TESTIMONIALS
-=================================*/
 
 .testimonials{
 
@@ -992,7 +962,7 @@ TESTIMONIALS
 
 }
 
-/* Responsive */
+
 
 @media (max-width:991px){
 
@@ -1019,9 +989,6 @@ TESTIMONIALS
     }
 
 }
-/*=================================
-TEAM
-=================================*/
 
 .leadership{
 
@@ -1132,9 +1099,6 @@ TEAM
 }
 
 
-/*======================================
-CAREERS
-======================================*/
 
 .career-section{
 
@@ -1288,9 +1252,6 @@ CAREERS
 
 }
 
-/*==================================================
-ABOUT SECTION
-==================================================*/
 
 .about,
 .purpose-section,
@@ -1344,9 +1305,6 @@ ABOUT SECTION
 
 }
 
-/*====================
-BUTTONS
-====================*/
 
 .about-buttons{
 
@@ -1406,9 +1364,6 @@ BUTTONS
 
 }
 
-/*====================
-IMAGE
-====================*/
 
 .about-image{
 
@@ -1436,9 +1391,6 @@ IMAGE
 
 }
 
-/*====================
-FEATURES
-====================*/
 
 .about-features{
 
@@ -1468,9 +1420,6 @@ FEATURES
 
 }
 
-/*====================
-MISSION / VISION
-====================*/
 
 .purpose-card{
 
@@ -1504,9 +1453,6 @@ MISSION / VISION
 
 }
 
-/*====================
-WHY CHOOSE
-====================*/
 
 .why-card{
 
@@ -1565,9 +1511,6 @@ WHY CHOOSE
 }
 
 
-/*================================
-CONTACT
-================================*/
 
 .contact-section{
     padding:100px 0;
@@ -1706,9 +1649,6 @@ textarea.contact-input{
     background:#fff;
     color:#1f8cff;
 }
-/*==============================
-INPUT ICONS
-===============================*/
 
 .input-box{
 
@@ -1766,9 +1706,6 @@ INPUT ICONS
 
 
 
-/*====================
-RESPONSIVE
-====================*/
 
 @media(max-width:991px){
 
@@ -1834,9 +1771,6 @@ RESPONSIVE
 
 }
 
-/*==================================
-PURPOSE STATS
-==================================*/
 
 .purpose-stats{
 
@@ -1894,9 +1828,6 @@ PURPOSE STATS
 
 }
 
-/*==============================
-THANK YOU PAGE
-==============================*/
 
 .thankyou-page{
     min-height:100vh;
@@ -1949,9 +1880,6 @@ THANK YOU PAGE
     margin-top:20px;
 }
 
-/*======================================
-CAREER SUCCESS PAGE
-======================================*/
 
 .career-success-page{
     min-height:100vh;
