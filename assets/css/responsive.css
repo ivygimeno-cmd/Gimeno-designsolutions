@@ -1,29 +1,1321 @@
-@media(max-width:991px){
 
-section{
 
-padding:80px 0;
+
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    width: 100%;
+}
+
+
+
+@media (max-width: 1199.98px) {
+
+    section {
+        padding: 90px 0;
+    }
+
+    
+    .custom-navbar {
+        padding: 18px 0;
+    }
+
+    .navbar-brand img {
+        height: 48px;
+    }
+
+    .navbar-nav {
+        gap: 5px;
+    }
+
+    .nav-link {
+        font-size: 0.9rem;
+    }
+
+    
+    .hero {
+        min-height: 100vh;
+        padding-top: 120px;
+        padding-bottom: 70px;
+    }
+
+    .hero-content {
+        padding-top: 50px;
+    }
+
+    .hero h1 {
+        font-size: 4rem;
+    }
+
+    .hero p {
+        max-width: 620px;
+        font-size: 1rem;
+    }
+
+    
+    .about,
+    .purpose-section,
+    .why-choose-section {
+        padding: 95px 0;
+    }
+
+    .about h2,
+    .purpose-section h2,
+    .why-choose-section h2,
+    .contact-title h2 {
+        font-size: 43px;
+    }
+
+    
+    .service-card {
+        padding: 35px 25px;
+    }
+
+    .why-card {
+        min-height: 370px;
+        padding: 28px;
+    }
+
+    .testimonial-card {
+        padding: 30px;
+    }
+
+    .leader-card {
+        padding: 40px 25px;
+    }
+
+    
+    .contact-card,
+    .contact-info {
+        padding: 30px;
+    }
+
+    .contact-info h3 {
+        font-size: 30px;
+    }
+
+    
+    .career-form {
+        padding: 35px;
+    }
 
 }
 
+
+
+@media (max-width: 991.98px) {
+
+    section {
+        padding: 80px 0;
+    }
+
+    
+    .custom-navbar {
+        padding: 14px 0;
+        background: rgba(8, 18, 33, 0.96);
+        backdrop-filter: blur(18px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .navbar-brand img {
+        height: 45px;
+    }
+
+    .navbar-toggler {
+        width: 46px;
+        height: 42px;
+        padding: 0;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        border-radius: 10px;
+        color: #ffffff;
+        box-shadow: none;
+    }
+
+    .navbar-toggler:focus {
+        box-shadow: none;
+        border-color: #0077ff;
+    }
+
+    .navbar-toggler i {
+        color: #ffffff;
+        font-size: 21px;
+    }
+
+    .navbar-collapse {
+        margin-top: 15px;
+        padding: 20px;
+        background: #101c30;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 16px;
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.3);
+    }
+
+    .navbar-nav {
+        width: 100%;
+        gap: 4px;
+    }
+
+    .nav-item {
+        width: 100%;
+    }
+
+    .nav-link {
+        display: block;
+        width: 100%;
+        padding: 12px 10px !important;
+        border-radius: 8px;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+        padding-left: 16px !important;
+        background: rgba(0, 119, 255, 0.12);
+    }
+
+    .nav-link::after,
+    .nav-link.active::after {
+        display: none;
+    }
+
+    .language-switcher {
+        width: 100%;
+        margin-top: 10px;
+        margin-left: 0 !important;
+    }
+
+    .lang-btn {
+        width: 100%;
+        height: 44px;
+    }
+
+    .lang-menu {
+        position: static;
+        width: 100%;
+        margin-top: 8px;
+    }
+
+    
+    .hero {
+        min-height: auto;
+        align-items: center;
+        padding-top: 145px;
+        padding-bottom: 100px;
+        background-position: center;
+    }
+
+    .hero-content {
+        padding-top: 20px;
+    }
+
+    .hero-logo {
+        margin-bottom: 25px;
+    }
+
+    .hero-logo img {
+        width: 85px;
+    }
+
+    .company-name {
+        font-size: 0.82rem;
+        letter-spacing: 4px;
+    }
+
+    .hero h1 {
+        max-width: 800px;
+        font-size: 3.5rem;
+        letter-spacing: -1.5px;
+    }
+
+    .hero p {
+        max-width: 700px;
+        margin-top: 22px;
+    }
+
+    .hero-buttons {
+        margin-top: 35px;
+    }
+
+    .scroll-down {
+        display: none;
+    }
+
+    
+    .service-card {
+        padding: 32px 25px;
+    }
+
+    .service-icon {
+        width: 65px;
+        height: 65px;
+        font-size: 27px;
+    }
+
+    
+    .project-content {
+        padding: 22px;
+    }
+
+    .project-content h4 {
+        font-size: 1.4rem;
+    }
+
+    
+    .testimonial-text {
+        min-height: auto;
+    }
+
+    
+    .leader-card {
+        padding: 35px 25px;
+    }
+
+    .leader-card img {
+        width: 155px;
+        height: 155px;
+    }
+
+    
+    .about,
+    .purpose-section,
+    .why-choose-section {
+        padding: 85px 0;
+    }
+
+    .about h2,
+    .purpose-section h2,
+    .why-choose-section h2,
+    .contact-title h2 {
+        font-size: 39px;
+    }
+
+    .about-buttons {
+        justify-content: flex-start;
+        margin-top: 25px;
+    }
+
+    .about-image {
+        margin-bottom: 35px;
+    }
+
+    .purpose-card {
+        height: 100%;
+    }
+
+    .why-card {
+        min-height: auto;
+    }
+
+    
+    .purpose-stats {
+        flex-wrap: wrap;
+    }
+
+    .stat-box {
+        flex: 1 1 calc(50% - 10px);
+    }
+
+    
+    .contact-section {
+        padding: 80px 0;
+    }
+
+    .contact-title {
+        margin-bottom: 45px !important;
+    }
+
+    .contact-card,
+    .contact-info {
+        padding: 30px;
+    }
+
+    .contact-info {
+        margin-top: 25px;
+    }
+
+    .contact-social {
+        margin-top: 35px;
+    }
+
+    
+    .career-section {
+        padding: 120px 0 70px;
+    }
+
+    .career-photo {
+        max-height: 520px;
+        margin-bottom: 30px;
+    }
+
+    .career-form {
+        padding: 32px;
+    }
+
+    
+    .thankyou-card {
+        max-width: 800px;
+        padding: 50px 35px;
+    }
+
+    .career-success-card {
+        max-width: 800px;
+        padding: 55px 40px;
+    }
+
+    .career-success-card h1 {
+        font-size: 40px;
+    }
+
 }
 
-@media(max-width:768px){
 
-section{
 
-padding:70px 0;
+@media (max-width: 767.98px) {
+
+    section {
+        padding: 70px 0;
+    }
+
+    
+    .custom-navbar {
+        padding: 12px 0;
+    }
+
+    .navbar-brand img {
+        height: 42px;
+    }
+
+    .navbar-collapse {
+        padding: 18px;
+    }
+
+    
+    .hero {
+        min-height: auto;
+        padding-top: 125px;
+        padding-bottom: 80px;
+        text-align: center;
+        background-position: center;
+    }
+
+    .hero-content {
+        padding-top: 10px;
+    }
+
+    .hero-logo img {
+        width: 78px;
+        margin: 0 auto;
+    }
+
+    .company-name {
+        font-size: 0.75rem;
+        letter-spacing: 3px;
+    }
+
+    .hero-badge {
+        padding: 8px 15px;
+        font-size: 0.88rem;
+    }
+
+    .hero h1 {
+        max-width: 100%;
+        font-size: 3rem;
+        line-height: 1.15;
+        letter-spacing: -1px;
+    }
+
+    .hero p {
+        max-width: 620px;
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 1rem;
+        line-height: 1.8;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 14px;
+        margin-top: 30px;
+    }
+
+    .btn-primary-custom,
+    .btn-outline-custom {
+        padding: 14px 28px;
+    }
+
+    
+    .about,
+    .purpose-section,
+    .why-choose-section {
+        padding: 75px 0;
+    }
+
+    .about h2,
+    .purpose-section h2,
+    .why-choose-section h2,
+    .contact-title h2 {
+        font-size: 34px;
+    }
+
+    .section-description {
+        font-size: 0.98rem;
+    }
+
+    
+    .about-buttons {
+        justify-content: center;
+    }
+
+    .about-tab {
+        padding: 8px 15px;
+        font-size: 12px;
+    }
+
+    .about-features {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    
+    .service-card,
+    .testimonial-card,
+    .leader-card,
+    .purpose-card,
+    .why-card {
+        padding: 28px;
+    }
+
+    .service-card:hover,
+    .project-card:hover,
+    .testimonial-card:hover,
+    .leader-card:hover,
+    .purpose-card:hover,
+    .why-card:hover {
+        transform: translateY(-5px);
+    }
+
+    
+    .project-card img {
+        padding: 10px;
+    }
+
+    .project-content {
+        padding: 22px;
+    }
+
+    .project-content h4 {
+        font-size: 1.35rem;
+    }
+
+    
+    .testimonial-user img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .quote-icon {
+        font-size: 48px;
+    }
+
+    
+    .leader-card img {
+        width: 145px;
+        height: 145px;
+    }
+
+    
+    .purpose-stats {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+    .stat-box {
+        width: 100%;
+    }
+
+    
+    .contact-section {
+        padding: 70px 0;
+    }
+
+    .contact-title p {
+        max-width: 560px;
+    }
+
+    .contact-card,
+    .contact-info {
+        padding: 27px;
+        border-radius: 20px;
+    }
+
+    .contact-info h3 {
+        font-size: 28px;
+    }
+
+    .contact-item i {
+        width: 48px;
+        height: 48px;
+    }
+
+    .contact-social a {
+        width: 50px;
+        height: 50px;
+    }
+
+    
+    .career-section {
+        padding: 110px 0 65px;
+    }
+
+    .career-photo {
+        max-height: 470px;
+    }
+
+    .career-form {
+        padding: 28px;
+        border-radius: 20px;
+    }
+
+    .back-home {
+        margin-bottom: 30px;
+    }
+
+    
+    .thankyou-page {
+        padding: 25px;
+    }
+
+    .thankyou-card {
+        padding: 45px 30px;
+    }
+
+    .thankyou-icon {
+        width: 80px;
+        height: 80px;
+        font-size: 36px;
+    }
+
+    .thankyou-card h1 {
+        margin-top: 35px;
+        font-size: 35px;
+    }
+
+    .thankyou-card p {
+        font-size: 17px;
+    }
+
+    
+    .career-success-page {
+        padding: 30px 20px;
+    }
+
+    .career-success-card {
+        padding: 48px 30px;
+    }
+
+    .career-success-icon {
+        width: 75px;
+        height: 75px;
+        margin-bottom: 28px;
+    }
+
+    .career-success-icon i {
+        font-size: 46px;
+    }
+
+    .career-success-card h1 {
+        font-size: 35px;
+    }
+
+    .career-success-text {
+        font-size: 17px;
+    }
 
 }
 
+
+
+@media (max-width: 575.98px) {
+
+    section {
+        padding: 60px 0;
+    }
+
+    .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    
+    .custom-navbar {
+        padding: 10px 0;
+    }
+
+    .navbar-brand img {
+        height: 39px;
+    }
+
+    .navbar-toggler {
+        width: 43px;
+        height: 40px;
+    }
+
+    .navbar-collapse {
+        margin-top: 12px;
+        padding: 15px;
+        border-radius: 14px;
+    }
+
+    .nav-link {
+        font-size: 0.9rem;
+        padding: 11px 9px !important;
+    }
+
+    
+    .hero {
+        min-height: 100svh;
+        padding-top: 110px;
+        padding-bottom: 60px;
+    }
+
+    .hero-overlay {
+        background: rgba(5, 10, 20, 0.78);
+    }
+
+    .hero-logo {
+        margin-bottom: 20px;
+    }
+
+    .hero-logo img {
+        width: 70px;
+    }
+
+    .company-name {
+        margin-bottom: 16px;
+        font-size: 0.7rem;
+        letter-spacing: 2.5px;
+    }
+
+    .hero-badge {
+        margin-bottom: 17px;
+        padding: 7px 13px;
+        font-size: 0.78rem;
+    }
+
+    .hero h1 {
+        font-size: 2.45rem;
+        line-height: 1.18;
+        letter-spacing: -0.8px;
+    }
+
+    .hero p {
+        margin-top: 20px;
+        font-size: 0.93rem;
+        line-height: 1.75;
+    }
+
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+        margin-top: 28px;
+    }
+
+    .btn-primary-custom,
+    .btn-outline-custom {
+        display: flex;
+        width: 100%;
+        min-height: 52px;
+        align-items: center;
+        justify-content: center;
+        padding: 13px 22px;
+        text-align: center;
+    }
+
+    
+    .about,
+    .purpose-section,
+    .why-choose-section {
+        padding: 65px 0;
+    }
+
+    .section-tag {
+        margin-bottom: 14px;
+        font-size: 12px;
+        letter-spacing: 1.5px;
+    }
+
+    .about h2,
+    .purpose-section h2,
+    .why-choose-section h2,
+    .contact-title h2 {
+        margin-bottom: 18px;
+        font-size: 29px;
+        line-height: 1.25;
+    }
+
+    .about p,
+    .purpose-section p,
+    .section-description {
+        font-size: 0.92rem;
+        line-height: 1.8;
+    }
+
+    
+    .about-image {
+        border-radius: 18px;
+    }
+
+    .about-buttons {
+        justify-content: flex-start;
+        gap: 8px;
+        margin-top: 22px;
+    }
+
+    .about-tab {
+        flex: 1 1 auto;
+        padding: 8px 12px;
+        font-size: 11px;
+    }
+
+    .about-features {
+        margin-top: 28px;
+    }
+
+    .about-features div {
+        font-size: 0.9rem;
+    }
+
+    
+    .service-card {
+        padding: 25px 22px;
+        border-radius: 18px;
+    }
+
+    .service-icon {
+        width: 58px;
+        height: 58px;
+        margin-bottom: 20px;
+        border-radius: 15px;
+        font-size: 24px;
+    }
+
+    .service-card h4 {
+        font-size: 1.2rem;
+    }
+
+    .service-card p {
+        font-size: 0.9rem;
+        line-height: 1.75;
+    }
+
+    
+    .project-card {
+        border-radius: 18px;
+    }
+
+    .project-card img {
+        aspect-ratio: 16 / 10;
+        padding: 8px;
+        border-radius: 14px;
+    }
+
+    .project-content {
+        padding: 20px;
+    }
+
+    .project-content span {
+        font-size: 0.76rem;
+    }
+
+    .project-content h4 {
+        margin: 9px 0;
+        font-size: 1.25rem;
+    }
+
+    .project-content p {
+        font-size: 0.9rem;
+        line-height: 1.7;
+    }
+
+    
+    .testimonial-card {
+        padding: 25px 22px;
+        border-radius: 18px;
+    }
+
+    .stars {
+        font-size: 17px;
+    }
+
+    .testimonial-text {
+        margin-bottom: 25px;
+        font-size: 0.9rem;
+        line-height: 1.75;
+    }
+
+    .testimonial-user {
+        gap: 12px;
+    }
+
+    .testimonial-user img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .testimonial-user h5 {
+        font-size: 0.95rem;
+    }
+
+    .testimonial-user span {
+        font-size: 0.82rem;
+    }
+
+    
+    .leader-card {
+        padding: 30px 22px;
+        border-radius: 18px;
+    }
+
+    .leader-card img {
+        width: 135px;
+        height: 135px;
+        margin-bottom: 22px;
+    }
+
+    .leader-card h3 {
+        font-size: 1.35rem;
+    }
+
+    .leader-position {
+        font-size: 0.9rem;
+    }
+
+    .leader-card p {
+        font-size: 0.9rem;
+    }
+
+    
+    .purpose-card,
+    .why-card {
+        padding: 24px 22px;
+        border-radius: 18px;
+    }
+
+    .purpose-card h3 {
+        font-size: 1.35rem;
+    }
+
+    .why-card i {
+        font-size: 30px;
+    }
+
+    .why-card h4 {
+        font-size: 1.2rem;
+    }
+
+    .why-card p {
+        font-size: 0.9rem;
+    }
+
+    .purpose-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-box {
+        padding: 15px;
+    }
+
+    
+    .contact-section {
+        padding: 60px 0;
+    }
+
+    .contact-title {
+        margin-bottom: 35px !important;
+    }
+
+    .contact-title p {
+        font-size: 0.92rem;
+    }
+
+    .contact-card,
+    .contact-info {
+        padding: 23px 20px;
+        border-radius: 18px;
+    }
+
+    .contact-input {
+        min-height: 52px;
+        padding: 13px 15px;
+        font-size: 0.9rem;
+    }
+
+    .input-box input {
+        padding-left: 47px;
+    }
+
+    .textarea-box textarea {
+        min-height: 130px;
+        padding-left: 47px;
+    }
+
+    .input-box i {
+        left: 16px;
+        font-size: 16px;
+    }
+
+    .btn-contact {
+        min-height: 52px;
+        padding: 14px;
+    }
+
+    .contact-info h3 {
+        font-size: 25px;
+    }
+
+    .contact-info > p {
+        margin-bottom: 28px;
+        font-size: 0.9rem;
+    }
+
+    .contact-item {
+        gap: 14px;
+    }
+
+    .contact-item i {
+        width: 44px;
+        height: 44px;
+        font-size: 16px;
+    }
+
+    .contact-item h5 {
+        font-size: 1rem;
+    }
+
+    .contact-item span {
+        display: block;
+        max-width: 100%;
+        overflow-wrap: anywhere;
+        font-size: 0.85rem;
+    }
+
+    .contact-social {
+        justify-content: flex-start;
+        gap: 12px;
+        margin-top: 30px;
+    }
+
+    .contact-social a {
+        width: 47px;
+        height: 47px;
+        font-size: 18px;
+    }
+
+    
+    .career-section {
+        padding: 100px 0 55px;
+    }
+
+    .career-photo {
+        max-height: 390px;
+        border-radius: 18px;
+    }
+
+    .career-form {
+        padding: 23px 20px;
+        border-radius: 18px;
+    }
+
+    .career-section .form-control,
+    .career-section .form-select {
+        min-height: 50px;
+        font-size: 0.9rem;
+    }
+
+    .career-section textarea.form-control {
+        min-height: 120px;
+        height: 120px;
+    }
+
+    .career-section .btn-primary-custom {
+        min-height: 52px;
+        font-size: 15px;
+    }
+
+    .back-home {
+        margin-bottom: 25px;
+        padding: 9px 15px;
+        font-size: 0.88rem;
+    }
+
+    
+    .thankyou-page {
+        padding: 18px;
+    }
+
+    .thankyou-card {
+        padding: 38px 22px;
+        border-radius: 18px;
+    }
+
+    .thankyou-icon {
+        width: 72px;
+        height: 72px;
+        font-size: 31px;
+    }
+
+    .thankyou-card h1 {
+        margin-top: 30px;
+        font-size: 29px;
+    }
+
+    .thankyou-card p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .thankyou-card .btn-primary-custom {
+        margin-top: 10px;
+    }
+
+    
+    .career-success-page {
+        padding: 20px 15px;
+    }
+
+    .career-success-card {
+        padding: 40px 22px;
+        border-radius: 19px;
+    }
+
+    .career-success-icon {
+        width: 68px;
+        height: 68px;
+        margin-bottom: 24px;
+    }
+
+    .career-success-icon i {
+        font-size: 40px;
+    }
+
+    .career-success-tag {
+        padding: 7px 14px;
+        font-size: 11px;
+        letter-spacing: 1.4px;
+    }
+
+    .career-success-card h1 {
+        font-size: 29px;
+    }
+
+    .career-success-text {
+        font-size: 15px;
+        line-height: 1.75;
+    }
+
+    .career-success-info {
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        padding: 13px 16px;
+        border-radius: 15px;
+        font-size: 13px;
+    }
+
+    .career-success-card .btn-primary-custom {
+        width: 100%;
+        justify-content: center;
+        padding: 14px 22px;
+    }
+
 }
 
-@media(max-width:576px){
 
-section{
 
-padding:60px 0;
+@media (max-width: 400px) {
+
+    .container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    
+    .navbar-brand img {
+        height: 36px;
+    }
+
+    .navbar-toggler {
+        width: 40px;
+        height: 38px;
+    }
+
+    
+    .hero {
+        padding-top: 100px;
+        padding-bottom: 50px;
+    }
+
+    .hero-logo img {
+        width: 62px;
+    }
+
+    .company-name {
+        font-size: 0.64rem;
+        letter-spacing: 2px;
+    }
+
+    .hero-badge {
+        font-size: 0.7rem;
+    }
+
+    .hero h1 {
+        font-size: 2.05rem;
+        line-height: 1.2;
+    }
+
+    .hero p {
+        font-size: 0.87rem;
+    }
+
+    .btn-primary-custom,
+    .btn-outline-custom {
+        min-height: 49px;
+        padding: 12px 18px;
+        font-size: 0.88rem;
+    }
+
+    
+    .about h2,
+    .purpose-section h2,
+    .why-choose-section h2,
+    .contact-title h2 {
+        font-size: 26px;
+    }
+
+    
+    .about-buttons {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .about-tab {
+        width: 100%;
+    }
+
+    
+    .service-card,
+    .testimonial-card,
+    .leader-card,
+    .purpose-card,
+    .why-card {
+        padding: 22px 18px;
+    }
+
+    
+    .stat-box h4 {
+        font-size: 17px;
+    }
+
+    .stat-box span {
+        font-size: 13px;
+    }
+
+    
+    .contact-card,
+    .contact-info {
+        padding: 20px 17px;
+    }
+
+    .contact-item {
+        gap: 11px;
+    }
+
+    .contact-item i {
+        width: 41px;
+        height: 41px;
+    }
+
+    
+    .career-form {
+        padding: 20px 17px;
+    }
+
+    
+    .thankyou-card,
+    .career-success-card {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .career-success-card h1,
+    .thankyou-card h1 {
+        font-size: 26px;
+    }
 
 }
+
+
+
+@media (max-height: 700px) and (min-width: 768px) {
+
+    .hero {
+        min-height: 700px;
+        padding-top: 110px;
+        padding-bottom: 60px;
+    }
+
+    .hero-content {
+        padding-top: 20px;
+    }
+
+    .hero h1 {
+        font-size: 3.4rem;
+    }
+
+    .hero p {
+        margin-top: 18px;
+    }
+
+    .hero-buttons {
+        margin-top: 28px;
+    }
+
+    .scroll-down {
+        display: none;
+    }
+
+}
+
+
+
+@media (hover: none) {
+
+    .service-card:hover,
+    .project-card:hover,
+    .testimonial-card:hover,
+    .leader-card:hover,
+    .purpose-card:hover,
+    .why-card:hover,
+    .career-photo:hover {
+        transform: none;
+    }
+
+    .project-card:hover img,
+    .about-image:hover img,
+    .leader-card:hover img {
+        transform: none;
+    }
 
 }

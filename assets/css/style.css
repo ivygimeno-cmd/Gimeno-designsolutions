@@ -752,91 +752,17 @@ background:#3B82F6;
     margin:0;
 
 }
-
-@media (max-width:992px){
-
-.project-card img{
-
-    height:220px;
-
+.project-card {
+    overflow: hidden;
 }
 
+.project-card img {
+    transition: 0.4s ease;
 }
 
-@media (max-width:768px){
-
-.projects{
-
-    padding:70px 0;
-
+.project-card:hover img {
+    transform: scale(1.05);
 }
-
-.project-card{
-
-    margin-bottom:10px;
-
-}
-
-.project-card img{
-
-    height:210px;
-
-}
-
-.project-content{
-
-    padding:22px;
-
-}
-
-.project-content h4{
-
-    font-size:1.35rem;
-
-}
-
-}
-
-@media (max-width:576px){
-
-.project-card img{
-
-    height:190px;
-
-}
-
-.project-content{
-
-    padding:18px;
-
-}
-
-.project-content h4{
-
-    font-size:1.2rem;
-
-}
-
-.project-content p{
-
-    font-size:.95rem;
-
-}
-
-}
-
-.project-card{
-    overflow:hidden;
-}
-
-.project-card img{
-    transition:0.4s ease;
-}
-
-.project-card:hover img{
-    transform:scale(1.05);
-}
-
 
 .testimonials{
 
@@ -960,33 +886,6 @@ background:#3B82F6;
 
     font-size:.95rem;
 
-}
-
-
-
-@media (max-width:991px){
-
-    .testimonial-text{
-
-        min-height:auto;
-
-    }
-
-}
-
-@media (max-width:768px){
-
-    .testimonial-card{
-
-        padding:28px;
-
-    }
-
-    .quote-icon{
-
-        font-size:45px;
-
-    }
 
 }
 
@@ -1077,24 +976,6 @@ background:#3B82F6;
     line-height:1.8;
 
     margin:0;
-
-}
-
-@media(max-width:768px){
-
-    .leader-card{
-
-        padding:35px 25px;
-
-    }
-
-    .leader-card img{
-
-        width:150px;
-
-        height:150px;
-
-    }
 
 }
 
@@ -1198,22 +1079,6 @@ background:#3B82F6;
     padding:16px;
 
     font-size:17px;
-
-}
-
-@media(max-width:991px){
-
-    .career-photo{
-
-        margin-top:40px;
-
-    }
-    .purpose-stats{
-
-    flex-direction:column;
-
-}
-
 }
 
 .back-home{
@@ -1704,74 +1569,6 @@ textarea.contact-input{
 }
 
 
-
-
-
-@media(max-width:991px){
-
-    .about,
-    .purpose-section,
-    .why-choose-section{
-
-        text-align:center;
-
-        padding:80px 0;
-
-    }
-
-    .about-buttons{
-
-        justify-content:center;
-
-        margin-bottom:30px;
-
-    }
-
-    .about-features{
-
-        grid-template-columns:1fr;
-
-    }
-
-}
-
-@media(max-width:768px){
-
-    .about h2,
-    .purpose-section h2,
-    .why-choose-section h2{
-
-        font-size:34px;
-
-    }
-
-    .about-tab{
-
-        font-size:12px;
-
-        padding:8px 14px;
-
-    }
-
-}
-
-@media(max-width:576px){
-
-    .about-buttons{
-
-        gap:8px;
-
-    }
-
-    .about-tab{
-
-        width:100%;
-
-    }
-
-}
-
-
 .purpose-stats{
 
     display:flex;
@@ -1976,36 +1773,4 @@ textarea.contact-input{
     gap:10px;
     padding:16px 34px;
     border-radius:50px;
-}
-
-@media (max-width:768px){
-
-    .career-success-card{
-        padding:45px 28px;
-    }
-
-    .career-success-icon{
-        width:50px;
-        height:50px;
-    }
-
-    .career-success-icon i{
-        font-size:42px;
-    }
-
-    .career-success-card h1{
-        font-size:34px;
-    }
-
-    .career-success-text{
-        font-size:16px;
-    }
-
-    .career-success-info{
-        display:flex;
-        justify-content:center;
-        flex-wrap:wrap;
-        font-size:14px;
-    }
-
 }
