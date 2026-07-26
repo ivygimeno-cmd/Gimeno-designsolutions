@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Graphic design portfolio of Gimeno Design Solutions.">
+    <title>Graphic Design Gallery | Gimeno Design Solutions</title>
+    <link rel="icon" href="assets/images/favoritesicon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body class="portfolio-page">
+    <a class="portfolio-back" href="index.html#projects">
+        <i class="fa-solid fa-arrow-left"></i>
+        Back to Projects
+    </a>
+
+    <header class="portfolio-page-header gallery-header">
+        <div class="container">
+            <span class="portfolio-eyebrow">Creative Portfolio</span>
+            <h1>Graphic Design Gallery</h1>
+            <p>
+                A collection of branding visuals, social media creatives,
+                promotional materials, and digital designs created for businesses and clients.
+            </p>
+        </div>
+    </header>
+
+    <main>
+        <section class="gallery-section" aria-labelledby="gallery-title">
+            <div class="container">
+                <div class="gallery-intro">
+                    <div>
+                        <span class="portfolio-eyebrow">Selected Works</span>
+                        <h2 id="gallery-title">Designs Built to Communicate Clearly</h2>
+                    </div>
+                    <p>Click any design to open the full-screen preview. Use the left and right arrows to browse.</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <button class="gallery-item" type="button" aria-label="Open graphic design 1"><img src="assets/images/graphic1.png" alt="Graphic design sample 1" loading="lazy"></button>
+                    <button class="gallery-item" type="button" aria-label="Open graphic design 2"><img src="assets/images/graphic2.png" alt="Graphic design sample 2" loading="lazy"></button>
+                    <button class="gallery-item" type="button" aria-label="Open graphic design 3"><img src="assets/images/graphic3.png" alt="Graphic design sample 3" loading="lazy"></button>
+                    <button class="gallery-item" type="button" aria-label="Open graphic design 4"><img src="assets/images/graphic4.png" alt="Graphic design sample 4" loading="lazy"></button>
+                    <button class="gallery-item" type="button" aria-label="Open graphic design 5"><img src="assets/images/graphic5.png" alt="Graphic design sample 5" loading="lazy"></button>
+                    <button class="gallery-item" type="button" aria-label="Open graphic design 6"><img src="assets/images/graphic6.png" alt="Graphic design sample 6" loading="lazy"></button>
+                    <button class="gallery-item" type="button" aria-label="Open graphic design 7"><img src="assets/images/graphic7.png" alt="Graphic design sample 7" loading="lazy"></button>
+                    <button class="gallery-item" type="button" aria-label="Open graphic design 8"><img src="assets/images/graphic8.png" alt="Graphic design sample 8" loading="lazy"></button>
+                    <button class="gallery-item" type="button" aria-label="Open graphic design 9"><img src="assets/images/graphic9.png" alt="Graphic design sample 9" loading="lazy"></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="portfolio-cta">
+            <div class="container">
+                <div class="portfolio-cta-card">
+                    <div>
+                        <span class="portfolio-eyebrow">Have a Project?</span>
+                        <h2>Need Creative Designs for Your Brand?</h2>
+                        <p>Let us create modern and engaging visuals tailored to your business.</p>
+                    </div>
+                    <a href="index.html#contact" class="portfolio-cta-btn">Start a Project <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" aria-hidden="true">
+        <button class="lightbox-close" type="button" aria-label="Close preview"><i class="fa-solid fa-xmark"></i></button>
+        <button class="lightbox-prev" type="button" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+        <img id="lightbox-img" src="" alt="Selected design preview">
+        <button class="lightbox-next" type="button" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+        <span class="lightbox-counter" id="lightbox-counter"></span>
+    </div>
+
+    <script>
+        const galleryItems = [...document.querySelectorAll('.gallery-item')];
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const counter = document.getElementById('lightbox-counter');
+        const closeBtn = document.querySelector('.lightbox-close');
+        const prevBtn = document.querySelector('.lightbox-prev');
+        const nextBtn = document.querySelector('.lightbox-next');
+        let currentIndex = 0;
+
+        function showImage(index) {
+            currentIndex = (index + galleryItems.length) % galleryItems.length;
+            const image = galleryItems[currentIndex].querySelector('img');
+            lightboxImg.src = image.src;
+            lightboxImg.alt = image.alt;
+            counter.textContent = `${currentIndex + 1} / ${galleryItems.length}`;
+        }
+
+        function openLightbox(index) {
+            showImage(index);
+            lightbox.classList.add('active');
+            lightbox.setAttribute('aria-hidden', 'false');
+            document.body.classList.add('lightbox-open');
+            closeBtn.focus();
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove('active');
+            lightbox.setAttribute('aria-hidden', 'true');
+            document.body.classList.remove('lightbox-open');
+            galleryItems[currentIndex].focus();
+        }
+
+        galleryItems.forEach((item, index) => item.addEventListener('click', () => openLightbox(index)));
+        nextBtn.addEventListener('click', () => showImage(currentIndex + 1));
+        prevBtn.addEventListener('click', () => showImage(currentIndex - 1));
+        closeBtn.addEventListener('click', closeLightbox);
+        lightbox.addEventListener('click', event => { if (event.target === lightbox) closeLightbox(); });
+        document.addEventListener('keydown', event => {
+            if (!lightbox.classList.contains('active')) return;
+            if (event.key === 'ArrowRight') showImage(currentIndex + 1);
+            if (event.key === 'ArrowLeft') showImage(currentIndex - 1);
+            if (event.key === 'Escape') closeLightbox();
+        });
+    </script>
+</body>
+</html>

@@ -16,10 +16,10 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
 
     
-    <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
 
-    <link rel="icon" type="image/png" href="assets/images/favoritesicon.png">   
+    <link rel="icon" type="image/png" href="../assets/images/favoritesicon.png">  
 
 </head>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
@@ -30,12 +30,12 @@
 
     <div class="container">
 
-        <a href="index.html" class="back-home">
+        <a href="../" class="back-home">
             <i class="bi bi-arrow-left"></i>
             Back to Home
         </a>
 
-        <div class="text-center mb-5">
+<div class="career-header text-center">
 
             <h2>Join Our Team</h2>
 
@@ -45,7 +45,7 @@
 
         </div>
 
-        <div class="row align-items-center g-5">
+        <div class="row align-items-stretch g-5">
 
             
 
@@ -78,20 +78,23 @@
 
                     <div class="mb-3">
 
-                        <select
-                            class="form-select"
-                            name="position"
-                            required>
+    <select
+    id="position"
+    class="form-select"
+    name="position"
+    required>
 
-                            <option value="">Position Applying For</option>
+    <option value="">Position Applying For</option>
 
-                            <option>Website Developer</option>
+    <option value="website">Website Developer</option>
 
-                            <option>Graphic Designer</option>
+    <option value="graphic">Graphic Designer</option>
 
-                            <option>Mobile App Developer</option>
+    <option value="mobile">Mobile App Developer</option>
 
-                        </select>
+    <option value="business">Business Development Executive</option>
+
+</select>
 
                     </div>
 
@@ -137,14 +140,19 @@
 
             
 
-            <div class="col-lg-7">
+    <div class="col-lg-7 d-flex">
 
-                <img
-                    src="assets/images/caree.png"
-                    class="career-photo"
-                    alt="Career">
+    <div class="job-info-card">
 
-            </div>
+        <h3>Job Information</h3>
+
+        <div id="job-description">
+            <p>Please select a position to view the job description.</p>
+        </div>
+
+    </div>
+
+</div>
 
         </div>
 
@@ -152,7 +160,7 @@
 
 </section>
 
-<script type="module" src="assets/js/careers.js"></script>
+<script type="module" src="../assets/js/careers.js"></script>
 
 </body>
 </html>
