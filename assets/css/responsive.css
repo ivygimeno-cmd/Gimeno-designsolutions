@@ -1316,3 +1316,182 @@ img{
         padding:28px 20px;
     }
 }
+/* =========================================================
+   PORTFOLIO SUBPAGES RESPONSIVE
+========================================================= */
+
+@media (max-width:991px){
+
+    .portfolio-page-header{
+        min-height:330px;
+        padding:105px 0 52px;
+    }
+
+    .gallery-intro{
+        grid-template-columns:1fr;
+        gap:16px;
+    }
+
+    .gallery-grid{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+
+    .sample-item,
+    .sample-item.reverse{
+        grid-template-columns:1fr;
+        gap:28px;
+    }
+
+    .sample-item.reverse .sample-image,
+    .sample-item.reverse .sample-content{
+        order:initial;
+    }
+
+    .sample-image,
+    .sample-image img{
+        min-height:360px;
+    }
+
+    .portfolio-cta-card{
+        align-items:flex-start;
+        flex-direction:column;
+        gap:24px;
+    }
+}
+
+@media (max-width:767px){
+
+    .portfolio-back{
+        top:16px;
+        left:16px;
+        min-height:42px;
+        padding:0 14px;
+        font-size:.82rem;
+    }
+
+    .portfolio-page-header{
+        min-height:auto;
+        padding:95px 20px 48px;
+    }
+
+    .portfolio-page-header h1{
+        font-size:clamp(2.35rem,10vw,3.4rem);
+    }
+
+    .portfolio-page-header p{
+        font-size:.94rem;
+        line-height:1.7;
+    }
+
+    .gallery-section,
+    .website-showcase{
+        padding:52px 0 60px;
+    }
+
+    .gallery-grid{
+        grid-template-columns:1fr;
+        gap:16px;
+    }
+
+    .gallery-item,
+    .gallery-item img{
+        min-height:280px;
+    }
+
+    .sample-item{
+        gap:22px;
+        margin-bottom:22px;
+        padding:20px;
+        border-radius:15px;
+    }
+
+    .sample-image,
+    .sample-image img{
+        min-height:280px;
+    }
+
+    .sample-content{
+        padding:0;
+    }
+
+    .sample-buttons{
+        flex-direction:column;
+    }
+
+    .sample-buttons a{
+        width:100%;
+    }
+
+    .portfolio-cta{
+        padding-bottom:55px;
+    }
+
+    .portfolio-cta-card{
+        padding:30px 25px;
+    }
+
+    .portfolio-cta-btn{
+        width:100%;
+    }
+
+    .lightbox{
+        padding:70px 18px;
+    }
+
+    .lightbox-prev{
+        left:12px;
+    }
+
+    .lightbox-next{
+        right:12px;
+    }
+
+    .lightbox-close{
+        top:15px;
+        right:15px;
+    }
+
+    .lightbox button{
+        width:44px;
+        height:44px;
+    }
+}
+
+@media (max-width:480px){
+
+    .portfolio-page-header{
+        padding-top:90px;
+        padding-bottom:42px;
+    }
+
+    .portfolio-eyebrow{
+        font-size:.68rem;
+        letter-spacing:.14em;
+    }
+
+    .portfolio-page-header h1{
+        margin-bottom:13px;
+    }
+
+    .gallery-intro h2{
+        font-size:2rem;
+    }
+
+    .gallery-item,
+    .gallery-item img{
+        min-height:245px;
+    }
+
+    .sample-item{
+        padding:16px;
+    }
+
+    .sample-image,
+    .sample-image img{
+        min-height:235px;
+    }
+
+    .sample-content h2{
+        font-size:1.75rem;
+    }
+}

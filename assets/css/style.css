@@ -1170,40 +1170,39 @@ background:#3B82F6;
 
     border-top:1px solid rgba(255,255,255,.08);
 }
+.leader-contact{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+    margin-top:25px;
+}
 
 .leader-contact i{
-    color:#0077ff;
+    color:#ffffff;
     font-size:20px;
-    margin-top:4px;
     flex-shrink:0;
 }
 
 .leader-contact div{
     display:flex;
-    flex-direction:column;
-    align-items:flex-start;
+    align-items:center;
+    gap:5px;
+    flex-wrap:wrap;
 }
 
 .leader-contact span{
-    color:#8FA5BF;
-    font-size:.82rem;
-    font-weight:700;
-
-    margin-bottom:4px;
-
-    text-transform:uppercase;
-    letter-spacing:1px;
+    color:#ffffff;
+    font-weight:600;
 }
 
 .leader-contact a{
-    color:#fff;
-    font-size:.95rem;
+    color:#0d6efd;
     text-decoration:none;
-    word-break:break-word;
 }
 
 .leader-contact a:hover{
-    color:#3A9DFF;
+    text-decoration:underline;
 }
 
 
@@ -2378,10 +2377,6 @@ textarea.contact-input{
     transform:translateX(3px);
 }
 
-/* =========================================================
-   PORTFOLIO SUBPAGES: WEBSITE SAMPLES + GRAPHIC GALLERY
-========================================================= */
-
 .portfolio-page{
     min-height:100vh;
     margin:0;
@@ -2395,22 +2390,24 @@ textarea.contact-input{
     z-index:2;
 }
 
+/* BACK BUTTON */
+
 .portfolio-back{
     position:fixed;
-    top:24px;
-    left:28px;
+    top:22px;
+    left:24px;
     z-index:1000;
     display:inline-flex;
     align-items:center;
-    gap:10px;
-    min-height:46px;
-    padding:0 18px;
+    gap:9px;
+    min-height:44px;
+    padding:0 17px;
     color:#ffffff;
     background:#111f35;
     border:1px solid rgba(255,255,255,.1);
-    border-radius:12px;
-    box-shadow:0 12px 30px rgba(0,0,0,.24);
-    font-size:.9rem;
+    border-radius:11px;
+    box-shadow:0 10px 26px rgba(0,0,0,.22);
+    font-size:.88rem;
     font-weight:700;
     text-decoration:none;
     transition:.25s ease;
@@ -2423,12 +2420,14 @@ textarea.contact-input{
     transform:translateX(-3px);
 }
 
+/* PAGE HEADER */
+
 .portfolio-page-header{
     position:relative;
     display:flex;
     align-items:center;
-    min-height:500px;
-    padding:135px 0 85px;
+    min-height:360px;
+    padding:110px 0 58px;
     text-align:center;
     background:#0d1a2e;
     border-bottom:1px solid rgba(255,255,255,.07);
@@ -2439,108 +2438,115 @@ textarea.contact-input{
 .portfolio-page-header::after{
     content:"";
     position:absolute;
-    border:1px solid rgba(0,119,255,.18);
+    border:1px solid rgba(0,119,255,.15);
     border-radius:50%;
     pointer-events:none;
 }
 
 .portfolio-page-header::before{
-    width:360px;
-    height:360px;
-    top:-170px;
-    right:-90px;
+    width:300px;
+    height:300px;
+    top:-155px;
+    right:-80px;
 }
 
 .portfolio-page-header::after{
-    width:260px;
-    height:260px;
-    bottom:-150px;
-    left:-70px;
+    width:210px;
+    height:210px;
+    bottom:-125px;
+    left:-65px;
 }
 
 .portfolio-eyebrow{
     display:inline-flex;
     align-items:center;
+    justify-content:center;
     gap:9px;
-    margin-bottom:18px;
+    margin-bottom:15px;
     color:#3093ff;
-    font-size:.78rem;
+    font-size:.76rem;
     font-weight:800;
-    letter-spacing:.18em;
+    letter-spacing:.17em;
     text-transform:uppercase;
 }
 
 .portfolio-eyebrow::before{
     content:"";
-    width:26px;
+    width:25px;
     height:2px;
     background:#0077ff;
 }
 
 .portfolio-page-header h1{
-    max-width:900px;
-    margin:0 auto 22px;
+    max-width:850px;
+    margin:0 auto 16px;
     color:#ffffff;
-    font-size:clamp(2.7rem,6vw,5.1rem);
+    font-size:clamp(2.6rem,5vw,4.4rem);
     font-weight:800;
-    line-height:1.05;
-    letter-spacing:-.045em;
+    line-height:1.06;
+    letter-spacing:-.04em;
 }
 
 .portfolio-page-header p{
-    max-width:760px;
+    max-width:680px;
     margin:0 auto;
     color:#9fb2c9;
-    font-size:1.08rem;
-    line-height:1.85;
+    font-size:1rem;
+    line-height:1.75;
 }
+
+/* MAIN SECTIONS */
 
 .gallery-section,
 .website-showcase{
     position:relative;
-    padding:95px 0;
+    padding:65px 0 75px;
     background:#091426;
 }
 
+/* SECTION INTRO */
+
 .gallery-intro{
     display:grid;
-    grid-template-columns:minmax(0,1.1fr) minmax(280px,.9fr);
+    grid-template-columns:minmax(0,1.15fr) minmax(280px,.85fr);
     align-items:end;
-    gap:50px;
-    margin-bottom:46px;
+    gap:42px;
+    margin-bottom:34px;
 }
 
 .gallery-intro h2{
-    max-width:700px;
+    max-width:720px;
     margin:0;
     color:#ffffff;
-    font-size:clamp(2rem,4vw,3.25rem);
+    font-size:clamp(2rem,3.6vw,3rem);
     font-weight:800;
-    line-height:1.18;
+    line-height:1.16;
     letter-spacing:-.035em;
 }
 
 .gallery-intro > p{
     margin:0;
     color:#93a8c0;
-    font-size:1rem;
-    line-height:1.8;
+    font-size:.98rem;
+    line-height:1.75;
 }
+
+/* GRAPHIC GALLERY */
 
 .gallery-grid{
     display:grid;
     grid-template-columns:repeat(3,minmax(0,1fr));
-    gap:22px;
+    gap:20px;
 }
 
 .gallery-item{
     position:relative;
-    min-height:320px;
+    min-height:300px;
     padding:0;
     background:#132139;
     border:1px solid rgba(255,255,255,.08);
-    border-radius:18px;
-    box-shadow:0 18px 40px rgba(0,0,0,.18);
+    border-radius:16px;
+    box-shadow:0 16px 36px rgba(0,0,0,.18);
     cursor:zoom-in;
     overflow:hidden;
     transition:.3s ease;
@@ -2555,7 +2561,7 @@ textarea.contact-input{
     color:#ffffff;
     background:rgba(4,12,25,.58);
     font-family:"Font Awesome 6 Free";
-    font-size:2rem;
+    font-size:1.8rem;
     font-weight:900;
     opacity:0;
     transition:.3s ease;
@@ -2564,7 +2570,7 @@ textarea.contact-input{
 .gallery-item img{
     width:100%;
     height:100%;
-    min-height:320px;
+    min-height:300px;
     object-fit:cover;
     display:block;
     transition:.45s ease;
@@ -2573,8 +2579,8 @@ textarea.contact-input{
 .gallery-item:hover,
 .gallery-item:focus-visible{
     border-color:rgba(0,119,255,.5);
-    transform:translateY(-7px);
-    box-shadow:0 24px 55px rgba(0,0,0,.3);
+    transform:translateY(-6px);
+    box-shadow:0 22px 48px rgba(0,0,0,.28);
     outline:none;
 }
 
@@ -2585,8 +2591,10 @@ textarea.contact-input{
 
 .gallery-item:hover img,
 .gallery-item:focus-visible img{
-    transform:scale(1.055);
+    transform:scale(1.05);
 }
+
+/* LIGHTBOX */
 
 .lightbox{
     position:fixed;
@@ -2595,8 +2603,8 @@ textarea.contact-input{
     display:flex;
     align-items:center;
     justify-content:center;
-    padding:68px 90px;
-    background:rgba(2,8,18,.95);
+    padding:68px 88px;
+    background:rgba(2,8,18,.96);
     opacity:0;
     visibility:hidden;
     transition:.25s ease;
@@ -2608,19 +2616,19 @@ textarea.contact-input{
 }
 
 .lightbox img{
-    max-width:min(1100px,88vw);
+    max-width:min(1120px,88vw);
     max-height:82vh;
     object-fit:contain;
     border:1px solid rgba(255,255,255,.12);
-    border-radius:14px;
+    border-radius:13px;
     box-shadow:0 30px 90px rgba(0,0,0,.6);
 }
 
 .lightbox button{
     display:grid;
     place-items:center;
-    width:52px;
-    height:52px;
+    width:50px;
+    height:50px;
     padding:0;
     color:#ffffff;
     background:#14233a;
@@ -2639,9 +2647,9 @@ textarea.contact-input{
 
 .lightbox-close{
     position:absolute;
-    top:24px;
-    right:28px;
-    font-size:1.25rem;
+    top:22px;
+    right:26px;
+    font-size:1.2rem;
 }
 
 .lightbox-prev,
@@ -2651,16 +2659,21 @@ textarea.contact-input{
     transform:translateY(-50%);
 }
 
-.lightbox-prev{left:28px;}
-.lightbox-next{right:28px;}
+.lightbox-prev{
+    left:26px;
+}
+
+.lightbox-next{
+    right:26px;
+}
 
 .lightbox-counter{
     position:absolute;
-    bottom:25px;
+    bottom:23px;
     left:50%;
     transform:translateX(-50%);
     color:#dbe8f8;
-    font-size:.9rem;
+    font-size:.88rem;
     font-weight:700;
     letter-spacing:.08em;
 }
@@ -2669,24 +2682,26 @@ textarea.contact-input{
     overflow:hidden;
 }
 
+/* WEBSITE SAMPLE CARDS */
+
 .sample-item{
     display:grid;
-    grid-template-columns:minmax(0,1.1fr) minmax(350px,.9fr);
+    grid-template-columns:minmax(0,1.08fr) minmax(320px,.92fr);
     align-items:center;
-    gap:58px;
-    margin-bottom:42px;
-    padding:34px;
+    gap:46px;
+    margin-bottom:30px;
+    padding:28px;
     background:#111f35;
     border:1px solid rgba(255,255,255,.075);
-    border-radius:22px;
-    box-shadow:0 20px 48px rgba(0,0,0,.2);
+    border-radius:18px;
+    box-shadow:0 18px 42px rgba(0,0,0,.19);
     transition:.3s ease;
 }
 
 .sample-item:hover{
-    border-color:rgba(0,119,255,.3);
-    transform:translateY(-5px);
-    box-shadow:0 28px 62px rgba(0,0,0,.28);
+    border-color:rgba(0,119,255,.32);
+    transform:translateY(-4px);
+    box-shadow:0 24px 54px rgba(0,0,0,.27);
 }
 
 .sample-item.reverse .sample-image{
@@ -2699,80 +2714,83 @@ textarea.contact-input{
 
 .sample-image{
     position:relative;
-    min-height:360px;
+    min-height:300px;
     background:#071120;
     border:1px solid rgba(255,255,255,.08);
-    border-radius:16px;
+    border-radius:14px;
     overflow:hidden;
 }
 
 .sample-image img{
     width:100%;
     height:100%;
-    min-height:360px;
+    min-height:290px;
     object-fit:cover;
+    object-position:top center;
     display:block;
     transition:.5s ease;
 }
 
 .sample-item:hover .sample-image img{
-    transform:scale(1.035);
+    transform:scale(1.025);
 }
 
 .sample-content{
     position:relative;
-    padding:10px 10px 10px 0;
+    padding:5px 6px 5px 0;
 }
 
 .sample-number{
     display:block;
-    margin-bottom:14px;
-    color:#0077ff;
-    font-size:.82rem;
+    margin-bottom:12px;
+    color:#3093ff;
+    font-size:.78rem;
     font-weight:800;
-    letter-spacing:.18em;
+    letter-spacing:.17em;
 }
 
 .sample-content h2{
-    margin:0 0 18px;
+    margin:0 0 14px;
     color:#ffffff;
-    font-size:clamp(1.8rem,3vw,2.65rem);
+    font-size:clamp(1.75rem,2.8vw,2.45rem);
     font-weight:800;
-    line-height:1.15;
-    letter-spacing:-.035em;
+    line-height:1.16;
+    letter-spacing:-.03em;
 }
 
 .sample-content > p{
-    margin:0 0 24px;
+    margin:0 0 20px;
     color:#9fb2c9;
-    font-size:1rem;
-    line-height:1.85;
+    font-size:.96rem;
+    line-height:1.75;
 }
 
 .project-tech{
     display:flex;
     flex-wrap:wrap;
-    gap:9px;
-    margin-bottom:28px;
+    gap:8px;
+    margin-bottom:22px;
 }
 
 .project-tech span{
     display:inline-flex;
     align-items:center;
-    min-height:34px;
-    padding:0 12px;
+    min-height:32px;
+    padding:0 11px;
     color:#bcd0e7;
     background:#0b1729;
     border:1px solid rgba(255,255,255,.08);
     border-radius:999px;
-    font-size:.78rem;
+    font-size:.75rem;
     font-weight:700;
 }
+
+
 
 .sample-buttons{
     display:flex;
     flex-wrap:wrap;
-    gap:12px;
+    gap:10px;
 }
 
 .sample-buttons a,
@@ -2780,11 +2798,11 @@ textarea.contact-input{
     display:inline-flex;
     align-items:center;
     justify-content:center;
-    gap:9px;
-    min-height:48px;
-    padding:0 19px;
-    border-radius:10px;
-    font-size:.88rem;
+    gap:8px;
+    min-height:45px;
+    padding:0 17px;
+    border-radius:9px;
+    font-size:.84rem;
     font-weight:800;
     text-decoration:none;
     transition:.25s ease;
@@ -2803,7 +2821,7 @@ textarea.contact-input{
     background:#0868d4;
     border-color:#0868d4;
     transform:translateY(-2px);
-    box-shadow:0 12px 28px rgba(0,119,255,.28);
+    box-shadow:0 10px 24px rgba(0,119,255,.25);
 }
 
 .sample-secondary{
@@ -2819,8 +2837,10 @@ textarea.contact-input{
     transform:translateY(-2px);
 }
 
+
+
 .portfolio-cta{
-    padding:0 0 90px;
+    padding:0 0 70px;
     background:#091426;
 }
 
@@ -2828,20 +2848,20 @@ textarea.contact-input{
     display:flex;
     align-items:center;
     justify-content:space-between;
-    gap:45px;
-    padding:48px 52px;
+    gap:36px;
+    padding:38px 42px;
     background:#132139;
     border:1px solid rgba(255,255,255,.08);
     border-left:4px solid #0077ff;
-    border-radius:20px;
-    box-shadow:0 22px 52px rgba(0,0,0,.2);
+    border-radius:17px;
+    box-shadow:0 20px 46px rgba(0,0,0,.2);
 }
 
 .portfolio-cta-card h2{
-    max-width:720px;
-    margin:0 0 12px;
+    max-width:700px;
+    margin:0 0 10px;
     color:#ffffff;
-    font-size:clamp(1.75rem,3vw,2.7rem);
+    font-size:clamp(1.65rem,2.8vw,2.4rem);
     font-weight:800;
     line-height:1.2;
     letter-spacing:-.03em;
@@ -2850,5 +2870,6 @@ textarea.contact-input{
 .portfolio-cta-card p{
     margin:0;
     color:#9fb2c9;
-    line-height:1.75;
+    line-height:1.7;
 }
+
