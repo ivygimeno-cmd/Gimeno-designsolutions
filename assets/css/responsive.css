@@ -1150,7 +1150,6 @@ img{
     }
 
 }
-/* Portfolio subpages */
 @media (max-width:991px){
     .portfolio-page-header{
         min-height:430px;
@@ -1316,9 +1315,6 @@ img{
         padding:28px 20px;
     }
 }
-/* =========================================================
-   PORTFOLIO SUBPAGES RESPONSIVE
-========================================================= */
 
 @media (max-width:991px){
 

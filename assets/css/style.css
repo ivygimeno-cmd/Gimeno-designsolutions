@@ -2393,7 +2393,6 @@ textarea.contact-input{
     z-index:2;
 }
 
-/* BACK BUTTON */
 
 .portfolio-back{
     position:fixed;
@@ -2423,7 +2422,6 @@ textarea.contact-input{
     transform:translateX(-3px);
 }
 
-/* PAGE HEADER */
 
 .portfolio-page-header{
     position:relative;
@@ -2498,7 +2496,6 @@ textarea.contact-input{
     line-height:1.75;
 }
 
-/* MAIN SECTIONS */
 
 .gallery-section,
 .website-showcase{
@@ -2507,7 +2504,6 @@ textarea.contact-input{
     background:#091426;
 }
 
-/* SECTION INTRO */
 
 .gallery-intro{
     display:grid;
@@ -2534,7 +2530,6 @@ textarea.contact-input{
     line-height:1.75;
 }
 
-/* GRAPHIC GALLERY */
 
 .gallery-grid{
     display:grid;
@@ -2597,7 +2592,6 @@ textarea.contact-input{
     transform:scale(1.05);
 }
 
-/* LIGHTBOX */
 
 .lightbox{
     position:fixed;
@@ -2685,7 +2679,6 @@ textarea.contact-input{
     overflow:hidden;
 }
 
-/* WEBSITE SAMPLE CARDS */
 
 .sample-item{
     display:grid;
