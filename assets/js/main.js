@@ -1,6 +1,4 @@
-// ================================
-// NAVBAR SCROLL
-// ================================
+
 
 window.addEventListener("scroll", function () {
 
@@ -16,10 +14,6 @@ window.addEventListener("scroll", function () {
 
 });
 
-
-// ================================
-// EMAILJS
-// ================================
 
 emailjs.init("4qH_bk_U3udcmaTcZ");
 

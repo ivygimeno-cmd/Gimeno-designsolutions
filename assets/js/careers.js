@@ -5,10 +5,6 @@ import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 
 const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
 
-// =========================================
-// JOB DESCRIPTION
-// =========================================
-
 const positionSelect = document.getElementById("position");
 const description = document.getElementById("job-description");
 
@@ -121,37 +117,94 @@ if (positionSelect && description) {
 
 }
 
-// =========================================
-// FORM SUBMIT
-// =========================================
 
-const form = document.querySelector("form");
+const form = document.getElementById("careerForm");
 
-form.addEventListener("submit", async (e) => {
-    e.preventDefault();
+if (form) {
+    form.addEventListener("submit", async (e) => {
+        e.preventDefault();
 
-    const name = form.name.value;
-    const email = form.email.value;
-    const position = form.position.value;
-    const message = form.message.value;
-    const file = form.attachment.files[0];
+        const submitButton = form.querySelector('button[type="submit"]');
 
-    if (!file) {
-        alert("Please upload your resume.");
-        return;
-    }
+        const name = form.elements["name"].value.trim();
+        const email = form.elements["email"].value.trim();
+        const positionValue = form.elements["position"].value;
 
-    const filename = Date.now() + "_" + file.name;
+const positionNames = {
+    website: "Website Developer",
+    graphic: "Graphic Designer",
+    mobile: "Mobile App Developer",
+    business: "Business Development Executive"
+};
 
-    const { error } = await supabase.storage
-        .from("resumes")
-        .upload(filename, file);
+const position = positionNames[positionValue];
+        const aboutYourself = form.elements["message"].value.trim();
+        const file = form.elements["attachment"].files[0];
 
-    if (error) {
-        console.error(error);
-        alert("Resume upload failed.");
-        return;
-    }
+        if (!name || !email || !position || !aboutYourself || !file) {
+            alert("Please complete all required fields.");
+            return;
+        }
 
-    window.location.href = "../career-success/";
-});
+        submitButton.disabled = true;
+        submitButton.textContent = "Submitting Application...";
+
+        let resumePath = "";
+
+        try {
+            const cleanFileName = file.name.replace(
+                /[^a-zA-Z0-9._-]/g,
+                "_"
+            );
+
+            resumePath = `${Date.now()}_${cleanFileName}`;
+
+            const { error: uploadError } = await supabase.storage
+                .from("resumes")
+                .upload(resumePath, file, {
+                    cacheControl: "3600",
+                    upsert: false
+                });
+
+            if (uploadError) {
+                throw uploadError;
+            }
+
+            // Save application details
+            const { error: insertError } = await supabase
+                .from("career_applications")
+                .insert([
+                    {
+                        name: name,
+                        email: email,
+                        position: position,
+                        resume_path: resumePath,
+                        about_yourself: aboutYourself
+                    }
+                ]);
+
+            if (insertError) {
+                await supabase.storage
+                    .from("resumes")
+                    .remove([resumePath]);
+
+                throw insertError;
+            }
+
+            form.reset();
+
+            window.location.href = "../career-success/";
+
+        } catch (error) {
+            console.error("Application submission error:", error);
+
+            alert(
+                error.message ||
+                "Application submission failed. Please try again."
+            );
+
+            submitButton.disabled = false;
+            submitButton.textContent = "Submit Application";
+        }
+    });
+}
