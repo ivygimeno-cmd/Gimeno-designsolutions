@@ -61,66 +61,56 @@ stat_title3:"Quality Solutions",
 
 stat_desc3:"Modern, secure, and scalable systems tailored to your business needs.",
 
-why_title:"Why Businesses Choose Gimeno Design Solutions",
+why_title:"Why Work With Us",
 
-why_desc:"We combine creativity, innovation, and modern technology to help businesses grow faster with reliable digital solutions.",
+why_desc:"We build websites and digital systems around the needs of your business.",
 
-why_card1_title:"Modern Technology",
+why_card1_title:"Websites That Fit Your Business",
 
-why_card1_desc:"We develop secure, scalable, and future-ready digital solutions using the latest technologies to help businesses grow with confidence.",
+why_card1_desc:"We create websites based on your goals, services, and customers instead of using a one-size-fits-all approach.",
 
-why_card2_title:"Dedicated Team",
+why_card2_title:"Systems That Solve Problems",
 
-why_card2_desc:"Our experienced developers, designers, and IT professionals collaborate closely to deliver high-quality projects on time.",
+why_card2_desc:"From booking systems to databases and custom platforms, we build tools that make everyday business tasks easier.",
 
-why_card3_title:"Reliable Support",
+why_card3_title:"Design & Development",
 
-why_card3_desc:"We provide continuous technical support, maintenance, and system improvements to ensure long-term success after deployment.",
+why_card3_desc:"We bring design and development together so your website looks professional and works the way it should.",
 
-why_card4_title:"Innovative Solutions",
+why_card4_title:"Clear Project Scope",
 
-why_card4_desc:"Every project is carefully planned and customized to solve real business challenges through creativity and modern technology.",
+why_card4_desc:"We clearly define the project scope, deliverables, and inclusions before development begins.",
 
-services_title:"Digital Solutions <br> Built For Your Business",
 
-services_desc:"We provide modern technology solutions that help businesses improve operations, strengthen their brand, and grow online.",
 
 service1_title:"Website Development",
-service1_desc:"Professional, responsive, and SEO-friendly websites built to strengthen your online presence.",
+service1_desc:"Responsive websites designed around your business, services, customers, and goals.",
 
-service2_title:"Web Application Development",
-service2_desc:"Custom web applications built to automate workflows, improve productivity, and support your business operations.",
+service2_title:"Dashboard Systems",
+service2_desc:"Custom dashboards that organize business data, track important information, and simplify daily management.",
 
-service3_title:"Website Design",
-service3_desc:"Modern, user-focused website designs that provide an excellent experience across desktop, tablet, and mobile devices.",
+service3_title:"Database Solutions",
+service3_desc:"Structured database systems for managing records, organizing information, and supporting business operations.",
 
-service4_title:"Graphic Design",
-service4_desc:"Creative branding, marketing materials, UI designs, and visual identity solutions.",
+service4_title:"Branding & Graphic Design",
+service4_desc:"Branding, marketing materials, social media graphics, and visual designs created for your business.",
 
-service5_title:"Website Deployment",
-service5_desc:"Domain connection, hosting configuration, website deployment, maintenance, and ongoing technical support.",
+service5_title:"Business Systems",
+service5_desc:"Custom systems built to manage workflows, records, bookings, and other business processes.",
 
-service6_title:"Mobile App Development",
-service6_desc:"Modern Android and iOS mobile applications developed to help businesses connect with customers anytime, anywhere.",
-
-projects_title:"Featured Digital Projects",
-
-projects_desc:"A selection of websites, mobile applications, and creative digital solutions developed by Gimeno Design Solutions.",
-
+service6_title:"Deployment & Support",
+service6_desc:"Domain setup, website deployment, project updates, and technical assistance when needed.",
 project1_category:"Website Development",
-project1_title:"Automotive Dealership Website",
-project1_desc:"Modern responsive website designed for a premium automotive dealership, focused on showcasing vehicles and delivering a professional customer experience.",
+project1_title:"Lume Aesthetic Clinic",
+project1_desc:"Clinic website with an online booking system and database integration for managing appointments and client information.",
 
-project2_category:"Web Application",
-project2_title:"Custom Web Platform",
-project2_desc:"Custom web application built with modern web technologies, managed through GitHub, and deployed on Vercel for reliable cloud hosting.",
+project2_category:"Website Development",
+project2_title:"Velvetee Coffee",
+project2_desc:"Coffee shop website featuring its menu, gallery, reservations, and location with smooth GSAP animations.",
 
-project3_category:"Mobile App",
-project3_title:"Fitness Rewards App",
-project3_desc:"Flutter-based mobile application featuring step tracking, rewards, activity monitoring, and a clean, user-friendly interface.",
-
-project_btn:"Read Client Reviews",
-
+project3_category:"Web Platform",
+project3_title:"Likha",
+project3_desc:"A platform that connects clients with designers, allowing clients to post design projects and receive proposals from designers.",
 testimonial_title:"What Our Clients Say",
 
 testimonial_desc:"We take pride in delivering modern digital solutions that help businesses, students, and professionals achieve their goals.",
@@ -274,67 +264,56 @@ stat_title3:"优质解决方案",
 
 stat_desc3:"现代、安全、可扩展，并根据您的业务需求量身定制。",
 
-why_title:"为什么企业选择 Gimeno Design Solutions",
+why_title:"为什么选择与我们合作",
 
-why_desc:"我们结合创意、创新与现代技术，为企业提供可靠的数字化解决方案，助力业务快速增长。",
+why_desc:"我们根据您的业务需求，打造网站和数字化系统。",
 
-why_card1_title:"现代技术",
+why_card1_title:"符合您业务的网站",
 
-why_card1_desc:"我们采用最新技术开发安全、可扩展且面向未来的数字化解决方案，帮助企业自信成长。",
+why_card1_desc:"我们根据您的目标、服务和客户打造网站，而不是使用千篇一律的模板方案。",
 
-why_card2_title:"专业团队",
+why_card2_title:"解决实际问题的系统",
 
-why_card2_desc:"我们的开发人员、设计师和 IT 专家紧密合作，按时交付高质量项目。",
+why_card2_desc:"从预约系统、数据库到定制平台，我们打造帮助简化日常业务工作的工具。",
 
-why_card3_title:"可靠支持",
+why_card3_title:"设计与开发",
 
-why_card3_desc:"我们持续提供技术支持、系统维护和优化，确保项目上线后的长期成功。",
+why_card3_desc:"我们将设计与开发结合，让您的网站不仅专业美观，也能按照实际需求正常运行。",
 
-why_card4_title:"创新解决方案",
+why_card4_title:"清晰的项目范围",
 
-why_card4_desc:"每个项目都经过精心规划，并根据企业实际需求量身打造，以创意和现代技术解决真正的业务挑战。",
+why_card4_desc:"在开发开始之前，我们会明确项目范围、交付内容以及包含的服务。",
 
-services_title:"专为您的企业打造的<br>数字化解决方案",
-
-services_desc:"我们提供现代化技术解决方案，帮助企业优化运营、提升品牌形象并实现线上增长。",
 
 service1_title:"网站开发",
-service1_desc:"专业、响应式且符合 SEO 的网站，帮助您建立更强大的线上形象。",
+service1_desc:"根据您的业务、服务、客户和目标打造响应式网站。",
 
-service2_title:"Web 应用程序开发",
-service2_desc:"定制 Web 应用程序，帮助自动化工作流程、提高效率并支持企业运营。",
+service2_title:"仪表板系统",
+service2_desc:"定制仪表板用于整理业务数据、追踪重要信息并简化日常管理。",
 
-service3_title:"网站设计",
-service3_desc:"现代化、以用户为中心的网站设计，为桌面、平板和手机提供优秀的浏览体验。",
+service3_title:"数据库解决方案",
+service3_desc:"结构化数据库系统，用于管理记录、整理信息并支持企业运营。",
 
-service4_title:"平面设计",
-service4_desc:"提供创意品牌设计、营销素材、UI 设计和企业视觉形象解决方案。",
+service4_title:"品牌与平面设计",
+service4_desc:"为您的企业提供品牌设计、营销素材、社交媒体图形和视觉设计。",
 
-service5_title:"网站部署",
-service5_desc:"提供域名绑定、主机配置、网站上线、维护及持续技术支持。",
+service5_title:"业务系统",
+service5_desc:"定制系统用于管理工作流程、记录、预约以及其他业务流程。",
 
-service6_title:"移动应用开发",
-service6_desc:"开发现代 Android 和 iOS 应用程序，帮助企业随时随地连接客户。",
-
-projects_title:"精选数字项目",
-
-projects_desc:"Gimeno Design Solutions 开发的网站、移动应用和创新数字解决方案精选展示。",
+service6_title:"部署与技术支持",
+service6_desc:"提供域名设置、网站部署、项目更新以及必要的技术协助。",
 
 project1_category:"网站开发",
-project2_category:"Web 应用程序",
-project3_category:"移动应用",
+project1_title:"Lume 美容诊所",
+project1_desc:"美容诊所网站，包含在线预约系统和数据库，用于管理预约和客户信息。",
 
-project1_title:"汽车经销商网站",
-project2_title:"定制 Web 平台",
-project3_title:"健身奖励应用",
+project2_category:"网站开发",
+project2_title:"Velvetee Coffee",
+project2_desc:"咖啡店网站，展示菜单、图库、预约和地址，并加入流畅的 GSAP 动画效果。",
 
-project1_desc:"现代响应式汽车经销商网站，展示车辆并提供专业的客户体验。",
-
-project2_desc:"基于现代 Web 技术开发，并通过 GitHub 管理及 Vercel 云部署的定制平台。",
-
-project3_desc:"基于 Flutter 开发，具备步数追踪、奖励系统、活动监控及简洁友好的界面。",
-
-project_btn:"查看客户评价",
+project3_category:"Web 平台",
+project3_title:"Likha",
+project3_desc:"连接客户与设计师的平台，客户可以发布设计项目，设计师可以提交项目提案。",
 
 testimonial_title:"客户评价",
 
@@ -494,67 +473,55 @@ stat_title3:"Soluciones de Calidad",
 
 stat_desc3:"Sistemas modernos, seguros y escalables adaptados a las necesidades de su empresa.",
 
-why_title:"Por Qué las Empresas Eligen Gimeno Design Solutions",
+why_title:"¿Por Qué Trabajar Con Nosotros?",
 
-why_desc:"Combinamos creatividad, innovación y tecnología moderna para ayudar a las empresas a crecer más rápido con soluciones digitales confiables.",
+why_desc:"Creamos sitios web y sistemas digitales adaptados a las necesidades de su empresa.",
 
-why_card1_title:"Tecnología Moderna",
+why_card1_title:"Sitios Web Para Su Empresa",
 
-why_card1_desc:"Desarrollamos soluciones digitales seguras, escalables y preparadas para el futuro utilizando las últimas tecnologías para impulsar el crecimiento empresarial.",
+why_card1_desc:"Creamos sitios web basados en sus objetivos, servicios y clientes, en lugar de utilizar un enfoque estándar para todos.",
 
-why_card2_title:"Equipo Dedicado",
+why_card2_title:"Sistemas Que Resuelven Problemas",
 
-why_card2_desc:"Nuestros desarrolladores, diseñadores y profesionales de TI trabajan juntos para entregar proyectos de alta calidad a tiempo.",
+why_card2_desc:"Desde sistemas de reservas y bases de datos hasta plataformas personalizadas, desarrollamos herramientas que facilitan las tareas empresariales diarias.",
 
-why_card3_title:"Soporte Confiable",
+why_card3_title:"Diseño y Desarrollo",
 
-why_card3_desc:"Brindamos soporte técnico continuo, mantenimiento y mejoras del sistema para garantizar el éxito a largo plazo después de la implementación.",
+why_card3_desc:"Combinamos diseño y desarrollo para crear sitios web profesionales que funcionan de acuerdo con sus necesidades.",
 
-why_card4_title:"Soluciones Innovadoras",
+why_card4_title:"Alcance Claro del Proyecto",
 
-why_card4_desc:"Cada proyecto se planifica cuidadosamente y se personaliza para resolver desafíos empresariales reales mediante creatividad y tecnología moderna.",
-
-services_title:"Soluciones Digitales <br> Diseñadas Para Su Empresa",
-
-services_desc:"Ofrecemos soluciones tecnológicas modernas que ayudan a las empresas a mejorar sus operaciones, fortalecer su marca y crecer en línea.",
+why_card4_desc:"Definimos claramente el alcance, los entregables y los servicios incluidos antes de comenzar el desarrollo.",
 
 service1_title:"Desarrollo Web",
-service1_desc:"Sitios web profesionales, adaptables y optimizados para SEO que fortalecen su presencia en línea.",
+service1_desc:"Sitios web adaptables diseñados según su empresa, servicios, clientes y objetivos.",
 
-service2_title:"Desarrollo de Aplicaciones Web",
-service2_desc:"Aplicaciones web personalizadas para automatizar procesos, aumentar la productividad y respaldar las operaciones de su empresa.",
+service2_title:"Sistemas de Paneles",
+service2_desc:"Paneles personalizados que organizan datos empresariales, realizan seguimiento de información importante y simplifican la gestión diaria.",
 
-service3_title:"Diseño Web",
-service3_desc:"Diseños web modernos y centrados en el usuario que ofrecen una excelente experiencia en computadoras, tabletas y dispositivos móviles.",
+service3_title:"Soluciones de Bases de Datos",
+service3_desc:"Sistemas de bases de datos estructurados para gestionar registros, organizar información y apoyar las operaciones empresariales.",
 
-service4_title:"Diseño Gráfico",
-service4_desc:"Branding creativo, materiales de marketing, diseño de interfaces y soluciones de identidad visual.",
+service4_title:"Branding y Diseño Gráfico",
+service4_desc:"Branding, materiales de marketing, gráficos para redes sociales y diseños visuales creados para su empresa.",
 
-service5_title:"Implementación de Sitios Web",
-service5_desc:"Conexión de dominio, configuración de hosting, implementación del sitio web, mantenimiento y soporte técnico continuo.",
+service5_title:"Sistemas Empresariales",
+service5_desc:"Sistemas personalizados para gestionar flujos de trabajo, registros, reservas y otros procesos empresariales.",
 
-service6_title:"Desarrollo de Aplicaciones Móviles",
-service6_desc:"Aplicaciones modernas para Android e iOS desarrolladas para ayudar a las empresas a conectarse con sus clientes en cualquier momento y lugar.",
-
-projects_title:"Proyectos Digitales Destacados",
-
-projects_desc:"Una selección de sitios web, aplicaciones móviles y soluciones digitales desarrolladas por Gimeno Design Solutions.",
+service6_title:"Implementación y Soporte",
+service6_desc:"Configuración de dominios, implementación de sitios web, actualizaciones del proyecto y asistencia técnica cuando sea necesario.",
 
 project1_category:"Desarrollo Web",
-project2_category:"Aplicación Web",
-project3_category:"Aplicación Móvil",
+project1_title:"Lume Aesthetic Clinic",
+project1_desc:"Sitio web para una clínica estética con sistema de reservas en línea e integración de base de datos para gestionar citas e información de clientes.",
 
-project1_title:"Sitio Web para Concesionario",
-project2_title:"Plataforma Web Personalizada",
-project3_title:"Aplicación de Recompensas Fitness",
+project2_category:"Desarrollo Web",
+project2_title:"Velvetee Coffee",
+project2_desc:"Sitio web para una cafetería con menú, galería, reservas y ubicación, acompañado de animaciones fluidas con GSAP.",
 
-project1_desc:"Sitio web moderno y adaptable diseñado para un concesionario automotriz premium.",
-
-project2_desc:"Aplicación web personalizada desarrollada con tecnologías modernas y desplegada en Vercel.",
-
-project3_desc:"Aplicación Flutter con seguimiento de pasos, recompensas y monitoreo de actividades.",
-
-project_btn:"Leer Opiniones de Clientes",
+project3_category:"Plataforma Web",
+project3_title:"Likha",
+project3_desc:"Plataforma que conecta a clientes con diseñadores, permitiendo publicar proyectos de diseño y recibir propuestas de diseñadores.",
 
 testimonial_title:"Lo Que Dicen Nuestros Clientes",
 
